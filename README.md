@@ -1,0 +1,1 @@
+QA testing portfolio with test cases, checklists, bug reports, API and SQL testing examples.
